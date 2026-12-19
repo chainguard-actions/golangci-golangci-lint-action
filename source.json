@@ -1,6 +1,16 @@
 {
   "owner": "golangci",
   "repo": "golangci-lint-action",
-  "version": "",
-  "url": "https://github.com/golangci/golangci-lint-action"
+  "version": "v10.0.0",
+  "commit_sha": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
+  "url": "https://github.com/golangci/golangci-lint-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/golangci/golangci-lint-action/v10.0.0/sha256-72fcce65ba26494c93cc6e2c895817358dec49fb992963d36594e2fa83df862a.tar.gz",
+    "sha256": "72fcce65ba26494c93cc6e2c895817358dec49fb992963d36594e2fa83df862a",
+    "size_bytes": 1333092
+  }
 }
